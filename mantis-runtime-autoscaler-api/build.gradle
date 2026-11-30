@@ -15,10 +15,10 @@
  */
 
 dependencies {
-    implementation project(':mantis-runtime')
-    implementation project(':mantis-common')
-    api project(':mantis-control-plane:mantis-control-plane-client')
-    implementation project(':mantis-server:mantis-server-worker-client')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
+    implementation "io.mantisrx:mantis-common:${mantisVersion}"
+    api "io.mantisrx:mantis-control-plane-client:${mantisVersion}"
+    implementation "io.mantisrx:mantis-server-worker-client:${mantisVersion}"
     api project(":mantis-rxcontrol")
 
     implementation libraries.vavr
@@ -30,6 +30,6 @@ dependencies {
     testImplementation libraries.junit4
     testImplementation libraries.mockitoCore
     testImplementation libraries.vavrTest
-    testImplementation(testFixtures(project(":mantis-common")))
-    testImplementation(testFixtures(project(":mantis-control-plane:mantis-control-plane-core")))
+    testImplementation(testFixtures("io.mantisrx:mantis-common:${mantisVersion}"))
+    testImplementation(testFixtures("io.mantisrx:mantis-control-plane-core:${mantisVersion}"))
 }

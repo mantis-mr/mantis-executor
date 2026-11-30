@@ -1,0 +1,78 @@
+{
+  "environment": {
+    "image": "gradle:8.14-jdk17-jammy (JDK 17.0.21)",
+    "gradle_wrapper": "8.11.1",
+    "command": "./gradlew build akkaTest",
+    "maven_central": "via https://maven-central.storage-download.googleapis.com/maven2/ (Gradle init script on the build host only; not part of the repositories)",
+    "host_notes": [
+      "example.com is pinned in the build container's /etc/hosts: LeaderRedirectionRouteTest (mantis-control-plane-server) resolves it, and DNS lookups of external names hang on the build host. The unmodified monorepo fails that test the same way without the pin."
+    ]
+  },
+  "workspace": {
+    "result": "SUCCESSFUL",
+    "tests": {
+      "tests": 87,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "modules": {
+      "mantis-runtime-executor": {
+        "tests": 58,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-runtime-loader": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-rxcontrol": {
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "siblings_checked_out": [
+      "mantis-common",
+      "mantis-runtime",
+      "mantis-control-plane-api"
+    ]
+  },
+  "standalone": {
+    "result": "SUCCESSFUL",
+    "tests": {
+      "tests": 87,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "modules": {
+      "mantis-runtime-executor": {
+        "tests": 58,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-runtime-loader": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-rxcontrol": {
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "siblings_checked_out": [
+      "mantis-common"
+    ],
+    "note": "Other Mantis modules resolved from the published io.mantisrx 5.0.3 artifacts."
+  }
+}

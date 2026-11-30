@@ -1,0 +1,37 @@
+{
+  "upstream": "https://github.com/Netflix/mantis",
+  "upstream_branch": "master",
+  "upstream_commit": "a62cebaf833a65463b3e0222640701525950e2b7",
+  "upstream_release": "v5.0.3 (latest tag; HEAD is ahead of it)",
+  "repository": "mantis-executor",
+  "kind": "library",
+  "modules": [
+    "mantis-runtime-loader",
+    "mantis-rxcontrol",
+    "mantis-runtime-autoscaler-api",
+    "mantis-jm-akka",
+    "mantis-runtime-executor"
+  ],
+  "unbuilt_modules": [],
+  "path_renames": {
+    "mantis-runtime-loader/": "mantis-runtime-loader/",
+    "mantis-rxcontrol/": "mantis-rxcontrol/",
+    "mantis-runtime-autoscaler-api/": "mantis-runtime-autoscaler-api/",
+    "mantis-jm-akka/": "mantis-jm-akka/",
+    "mantis-runtime-executor/": "mantis-runtime-executor/",
+    "README.md": "UPSTREAM-README.md"
+  },
+  "historical_paths": 156,
+  "requires": [
+    "mantis-common",
+    "mantis-runtime",
+    "mantis-control-plane-api"
+  ],
+  "used_by": [
+    "mantis-connectors",
+    "mantis-server-agent",
+    "mantis-examples",
+    "mantis-testcontainers"
+  ],
+  "workspace_version": "5.0.3"
+}

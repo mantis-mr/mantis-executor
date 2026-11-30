@@ -16,10 +16,10 @@
 
 
 dependencies {
-    api project(":mantis-runtime")
+    api "io.mantisrx:mantis-runtime:${mantisVersion}"
     api project(":mantis-runtime-loader")
     api project(":mantis-runtime-autoscaler-api")
-    api project(":mantis-server:mantis-server-worker-client")
+    api "io.mantisrx:mantis-server-worker-client:${mantisVersion}"
 
     implementation libraries.slf4jApi
     implementation libraries.slf4jLog4j12
@@ -39,8 +39,8 @@ dependencies {
     testImplementation libraries.mockitoCore
     testImplementation 'org.hamcrest:hamcrest-all:1.3'
     testImplementation libraries.vavrTest
-    testImplementation(testFixtures(project(":mantis-common")))
-    testImplementation(testFixtures(project(":mantis-control-plane:mantis-control-plane-core")))
+    testImplementation(testFixtures("io.mantisrx:mantis-common:${mantisVersion}"))
+    testImplementation(testFixtures("io.mantisrx:mantis-control-plane-core:${mantisVersion}"))
 }
 
 // This task makes mantis-jm-akka.jar available to worker runtime without adding direct dependency

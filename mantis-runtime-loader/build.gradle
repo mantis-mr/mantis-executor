@@ -15,12 +15,12 @@
  */
 
 dependencies {
-    api project(":mantis-control-plane:mantis-control-plane-client")
+    api "io.mantisrx:mantis-control-plane-client:${mantisVersion}"
     implementation libraries.vavr
 
     testImplementation libraries.junit4
     testImplementation libraries.mockitoCore
-    testImplementation(testFixtures(project(":mantis-common")))
+    testImplementation(testFixtures("io.mantisrx:mantis-common:${mantisVersion}"))
 
 }
 

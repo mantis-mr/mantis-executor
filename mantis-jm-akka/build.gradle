@@ -17,10 +17,10 @@
 // apply plugin: 'com.github.johnrengelman.shadow'
 
 dependencies {
-    compileOnly project(":mantis-common")
+    compileOnly "io.mantisrx:mantis-common:${mantisVersion}"
     compileOnly project(":mantis-runtime-autoscaler-api")  // Add this for JobScalerContext
-    compileOnly project(":mantis-runtime")
-    compileOnly project(":mantis-control-plane:mantis-control-plane-core")  // Add this for Service interface
+    compileOnly "io.mantisrx:mantis-runtime:${mantisVersion}"
+    compileOnly "io.mantisrx:mantis-control-plane-core:${mantisVersion}"  // Add this for Service interface
 
     compileOnly libraries.akkaActor
     compileOnly libraries.slf4jApi
